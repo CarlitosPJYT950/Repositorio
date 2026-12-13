@@ -1,6 +1,7 @@
-#align(center)[
-  #text(size: 16pt),
-  [TACOS DE CHORIZOS CON PAPA Y HOJA DE MOSTAZA]
+#align(center)[#text[
+    size: 16pt,
+    [TACOS DE CHORIZOS CON PAPA Y HOJA DE MOSTAZA]
+  ]
 ]
 = INGREDIENTES
 - PAPA
